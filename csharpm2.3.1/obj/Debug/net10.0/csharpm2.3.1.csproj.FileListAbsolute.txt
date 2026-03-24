@@ -1,0 +1,14 @@
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.AssemblyInfoInputs.cache
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.AssemblyInfo.cs
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.csproj.CoreCompileInputs.cache
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\bin\Debug\net10.0\csharpm2.3.1.exe
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\bin\Debug\net10.0\csharpm2.3.1.deps.json
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\bin\Debug\net10.0\csharpm2.3.1.runtimeconfig.json
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\bin\Debug\net10.0\csharpm2.3.1.dll
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\bin\Debug\net10.0\csharpm2.3.1.pdb
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.dll
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\refint\csharpm2.3.1.dll
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.pdb
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\csharpm2.3.1.genruntimeconfig.cache
+C:\Users\пк\Desktop\csharpm2.3.1\csharpm2.3.1\obj\Debug\net10.0\ref\csharpm2.3.1.dll
